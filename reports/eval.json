@@ -1,0 +1,150 @@
+{
+  "evaluation_split": "GroupShuffleSplit by normalized type/name family",
+  "accuracy": 0.9821,
+  "macro_f1": 0.8566,
+  "per_class": {
+    "IfcFlowTerminal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 9.0
+    },
+    "IfcFurnishingElement": {
+      "precision": 0.7428571428571429,
+      "recall": 1.0,
+      "f1-score": 0.8524590163934426,
+      "support": 26.0
+    },
+    "IfcMember": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 83.0
+    },
+    "IfcRailing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 17.0
+    },
+    "IfcSlab": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "IfcStair": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 14.0
+    },
+    "IfcWall": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 276.0
+    },
+    "IfcWindow": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 77.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      26,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      83,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      17,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      276,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      77
+    ]
+  ],
+  "cm_labels": [
+    "IfcFlowTerminal",
+    "IfcFurnishingElement",
+    "IfcMember",
+    "IfcRailing",
+    "IfcSlab",
+    "IfcStair",
+    "IfcWall",
+    "IfcWindow"
+  ],
+  "n_test": 503,
+  "n_source_files": 1,
+  "overfitting_warning": "Evaluation uses a single IFC source file; metrics can still be optimistic."
+}

@@ -1,0 +1,19 @@
+# Core IFC
+ifcopenshell>=0.7.0
+
+# ML
+lightgbm>=4.0.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Embedding (Stage 5)
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4          # optional but strongly recommended
+
+# LLM client (Stage 6)
+groq>=0.18.0
+
+# Evaluation / plotting
+matplotlib>=3.7.0
+seaborn>=0.12.0

@@ -1,0 +1,359 @@
+element_id,name,predicted_class,confidence,reason,tier
+3WghND$tL64OKayb9VHFSn,M_RPC Female:Florence:482513,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.65, geom_mid=0.65",ml
+3WghND$tL64OKayb9VHFRW,M_RPC Male:Jay:482560,IfcFurnishingElement,0.9947,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.62, geom_mid=0.62",ml
+02b4vxvtD5HBo2EeUI69y3,Handtag skåp1:Handtag skåp:622271,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+02b4vxvtD5HBo2EeUI69zy,Handtag skåp1:Handtag skåp:622272,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+02b4vxvtD5HBo2EeUI66Ue,Kök - Kyl frys-en dörr:Frys:624148,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+02b4vxvtD5HBo2EeUI66Uf,Handtag kylfrys:Handtag kyl/frys:624149,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+02b4vxvtD5HBo2EeUI64uz,Handtag skåp1:Handtag skåp:634753,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+02b4vxvtD5HBo2EeUI64u_,Handtag skåp1:Handtag skåp:634754,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+02b4vxvtD5HBo2EeUI62mV,Handtag skåp1:Handtag skåp:642467,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3bptS3GYj4Qv2__W5Ei$UA,Serena bench with three drawers:Serena bench with three drawers:654398,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3bptS3GYj4Qv2__W5Ei$Tc,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:654546",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1kx7,Handtag skåp1:Handtag skåp:661815,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1kx8,Handtag skåp1:Handtag skåp:661816,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1jMA,Handtag skåp1:Handtag skåp:664186,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1jMB,Handtag skåp1:Handtag skåp:664187,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1jK4,Handtag skåp1:Handtag skåp:664308,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1jK5,Handtag skåp1:Handtag skåp:664309,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1jtX,Handtag skåp1:Handtag skåp:666129,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+28WUkjJ1r5wPzZDX9W1jtY,Handtag skåp1:Handtag skåp:666130,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We99x,Handtag skåp1:Handtag skåp:671262,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We99w,Handtag skåp1:Handtag skåp:671263,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We995,Kök - Kyl frys-en dörr:Frys:671264,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We994,Handtag kylfrys:Handtag kyl/frys:671265,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We991,Handtag skåp1:Handtag skåp:671268,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We990,Handtag skåp1:Handtag skåp:671269,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We99C,Handtag skåp1:Handtag skåp:671273,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We99E,Handtag skåp1:Handtag skåp:671275,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6We999,Handtag skåp1:Handtag skåp:671276,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6WeEa5,Handtag skåp1:Handtag skåp:673120,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6WeEa4,Handtag skåp1:Handtag skåp:673121,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6WeE5w,Serena bench with three drawers:Serena bench with three drawers:675103,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6WeE55,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:675104",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6WeFhK,Handtag skåp1:Handtag skåp:677553,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1KGNuJkf5FjQZDFQ6WeFhN,Handtag skåp1:Handtag skåp:677554,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nw7y,Kök - Kyl frys-en dörr:Frys:681805,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nw7$,Handtag kylfrys:Handtag kyl/frys:681806,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nw7W,Handtag skåp1:Handtag skåp:681809,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nw7Z,Handtag skåp1:Handtag skåp:681810,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nxMS,Handtag skåp1:Handtag skåp:684845,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nxMV,Handtag skåp1:Handtag skåp:684846,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nxzp,Serena bench with three drawers:Serena bench with three drawers:686530,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0X2$ayW0v5dBNxK3e4nxzo,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:686531",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8_sf,Handtag skåp1:Handtag skåp:686906,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8_se,Handtag skåp1:Handtag skåp:686907,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8_si,Handtag skåp1:Handtag skåp:686911,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8_ZS,Serena bench with three drawers:Serena bench with three drawers:687695,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8_Z3,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:687696",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8nTr,Handtag skåp1:Handtag skåp:688614,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8nTq,Handtag skåp1:Handtag skåp:688615,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8nuN,Handtag skåp1:Handtag skåp:690308,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8nuM,Handtag skåp1:Handtag skåp:690309,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8m1Q,Handtag skåp1:Handtag skåp:693961,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+11MreptMzBDAizZWBG8m1P,Handtag skåp1:Handtag skåp:693962,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H0$r,Handtag skåp1:Handtag skåp:696112,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H0$q,Handtag skåp1:Handtag skåp:696113,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H0zk,Handtag skåp1:Handtag skåp:696235,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H0zf,Handtag skåp1:Handtag skåp:696236,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Bx,M_Electric Lift-4 person:1000 x 880mm:696894,IfcFurnishingElement,0.8971,"ML [lightgbm] conf=0.90; signals: geom_max=3.1, geom_min=1.3, geom_vol=5.8",ml
+3GzoWuxxn4WO8bCtw8H3GM,Handtag skåp1:Handtag skåp:697555,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3GH,Handtag skåp1:Handtag skåp:697556,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3GG,Kök - Kyl frys-en dörr:Frys:697557,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3GJ,Handtag kylfrys:Handtag kyl/frys:697558,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3GS,Handtag skåp1:Handtag skåp:697561,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3GV,Handtag skåp1:Handtag skåp:697562,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3GR,Handtag skåp1:Handtag skåp:697566,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Gb,Handtag skåp1:Handtag skåp:697568,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Ga,Handtag skåp1:Handtag skåp:697569,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Gf,Handtag skåp1:Handtag skåp:697580,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Ge,Handtag skåp1:Handtag skåp:697581,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Go,Serena bench with three drawers:Serena bench with three drawers:697591,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3GzoWuxxn4WO8bCtw8H3Gz,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:697592",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4gR,Handtag skåp1:Handtag skåp:709494,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4gQ,Handtag skåp1:Handtag skåp:709495,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4gK,Handtag skåp1:Handtag skåp:709497,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4gN,Handtag skåp1:Handtag skåp:709498,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4rW,Handtag skåp1:Handtag skåp:709773,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4rZ,Handtag skåp1:Handtag skåp:709774,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4nc,Handtag skåp1:Handtag skåp:710027,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4nX,Handtag skåp1:Handtag skåp:710028,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4nY,Handtag skåp1:Handtag skåp:710031,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD42F,Handtag skåp1:Handtag skåp:711010,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD42E,Handtag skåp1:Handtag skåp:711011,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD428,Handtag skåp1:Handtag skåp:711013,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD42B,Handtag skåp1:Handtag skåp:711014,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD425,Handtag skåp1:Handtag skåp:711016,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD424,Handtag skåp1:Handtag skåp:711017,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD42V,Handtag skåp1:Handtag skåp:711026,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD42U,Handtag skåp1:Handtag skåp:711027,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4Bu,Serena bench with three drawers:Serena bench with three drawers:711445,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4Bx,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:711446",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4V6,Kök - Kyl frys-en dörr:Frys:712235,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4V1,Handtag kylfrys:Handtag kyl/frys:712236,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2m6FhmO0r2OgRBRP7hD4OV,Serena bench with three drawers:Serena bench with three drawers:712690,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95l5K,Serena bench with three drawers:Serena bench with three drawers:725312,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95l5L,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:725313",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95l5H,Serena bench with three drawers:Serena bench with three drawers:725317,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i02,Handtag skåp1:Handtag skåp:729110,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i03,Handtag skåp1:Handtag skåp:729111,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i26,Handtag skåp1:Handtag skåp:729234,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i27,Handtag skåp1:Handtag skåp:729235,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i21,Handtag skåp1:Handtag skåp:729237,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i22,Handtag skåp1:Handtag skåp:729238,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95i8k,Handtag skåp1:Handtag skåp:729658,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95iGc,Handtag skåp1:Handtag skåp:730162,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95iGd,Handtag skåp1:Handtag skåp:730163,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95iGX,Handtag skåp1:Handtag skåp:730165,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95iGY,Handtag skåp1:Handtag skåp:730166,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95iIq,Handtag skåp1:Handtag skåp:730272,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2v8sGyGFXDsRc80mj95iIr,Handtag skåp1:Handtag skåp:730273,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3Icxn5iZD46RLnvfRjDRHb,Handtag skåp1:Handtag skåp:731730,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3Icxn5iZD46RLnvfRjDRHa,Handtag skåp1:Handtag skåp:731731,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0xKelnDbLBsf$3TAffmU3X,M_RPC Beetle:M_RPC Beetle:746861,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1KMtYLyv9CyfGv8UjnM8dU,M_RPC Beetle:M_RPC Beetle:795965,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+2dAxltRn524vY2d5KNMrcT,M_RPC Beetle:M_RPC Beetle:807634,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An7g,M_RPC Beetle:M_RPC Beetle:810760,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An7i,M_RPC Beetle:M_RPC Beetle:810766,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An7Q,M_RPC Beetle:M_RPC Beetle:810808,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An6e,M_RPC Beetle:M_RPC Beetle:810826,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An6o,M_RPC Beetle:M_RPC Beetle:810832,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An6q,M_RPC Beetle:M_RPC Beetle:810838,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An6_,M_RPC Beetle:M_RPC Beetle:810844,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An60,M_RPC Beetle:M_RPC Beetle:810850,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_An6O,M_RPC Beetle:M_RPC Beetle:810874,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_Aoxm,M_RPC Beetle:M_RPC Beetle:811026,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_Aoxw,M_RPC Beetle:M_RPC Beetle:811032,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_Aoxy,M_RPC Beetle:M_RPC Beetle:811038,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_AoxP,M_RPC Beetle:M_RPC Beetle:811067,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_AowZ,M_RPC Beetle:M_RPC Beetle:811073,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1cFRppLhj948bTrzz_Aowb,M_RPC Beetle:M_RPC Beetle:811079,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+2BLn4xX2vF_gM9G5wfbVWH,M_RPC Beetle:M_RPC Beetle:829245,IfcRailing,0.8243,"ML [lightgbm] conf=0.82; signals: geom_vol=17, geom_max=3.8, geom_mid=2.9",ml
+2BLn4xX2vF_gM9G5wfbV3X,M_RPC Beetle:M_RPC Beetle:831437,IfcRailing,0.8243,"ML [lightgbm] conf=0.82; signals: geom_vol=17, geom_max=3.8, geom_mid=2.9",ml
+2BLn4xX2vF_gM9G5wfbPcq,Handtag skåp1:Handtag skåp:837272,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPcr,Handtag skåp1:Handtag skåp:837273,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPYf,Handtag skåp1:Handtag skåp:837509,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPYg,Handtag skåp1:Handtag skåp:837510,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPVn,Handtag skåp1:Handtag skåp:837853,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPVo,Handtag skåp1:Handtag skåp:837854,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPMI,Kök - Kyl frys-en dörr:Frys:838334,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPMJ,Handtag kylfrys:Handtag kyl/frys:838335,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPNj,Handtag skåp1:Handtag skåp:838337,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPNk,Handtag skåp1:Handtag skåp:838338,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPNz,Handtag skåp1:Handtag skåp:838353,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2BLn4xX2vF_gM9G5wfbPN_,Handtag skåp1:Handtag skåp:838354,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3kW2in6T58YuHUVjUiIHHY,M_Electric Lift-4 person wall based:MockUp A:847967,IfcWall,0.8826,"ML [lightgbm] conf=0.88; signals: geom_max=3.1, geom_min=1.5, geom_vol=6.9",ml
+1N4ygrFWX08Q8J7Fws7pYK,M_Electric Lift-4 person wall based:MockUp A:865497,IfcWall,0.8826,"ML [lightgbm] conf=0.88; signals: geom_max=3.1, geom_min=1.5, geom_vol=6.9",ml
+3U8bdGexDEOw9DXBmULrPa,Handtag skåp1:Handtag skåp:874479,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3U8bdGexDEOw9DXBmULrPx,Handtag skåp1:Handtag skåp:874480,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3U8bdGexDEOw9DXBmULrqF,Handtag skåp1:Handtag skåp:875652,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3U8bdGexDEOw9DXBmULrqE,Handtag skåp1:Handtag skåp:875653,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+1q9pLykVT2tOtz_4Xjbv1L,M_RPC Beetle:M_RPC Beetle:879248,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1q9pLykVT2tOtz_4Xjbv1J,M_RPC Beetle:M_RPC Beetle:879254,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1q9pLykVT2tOtz_4Xjbv1P,M_RPC Beetle:M_RPC Beetle:879260,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1q9pLykVT2tOtz_4Xjbv75,M_RPC Beetle:M_RPC Beetle:879360,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+1q9pLykVT2tOtz_4Xjbv7l,M_RPC Beetle:M_RPC Beetle:879402,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_vol=14, geom_max=3.9, geom_mid=2.4",ml
+3pFbansyD0KOHFtJHrTtxh,Handtag skåp1:Handtag skåp:887772,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtxg,Handtag skåp1:Handtag skåp:887773,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtaZ,Handtag skåp1:Handtag skåp:887828,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtaY,Handtag skåp1:Handtag skåp:887829,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYe,Handtag skåp1:Handtag skåp:888223,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYN,Handtag skåp1:Handtag skåp:888224,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYM,Kök - Kyl frys-en dörr:Frys:888225,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYL,Handtag kylfrys:Handtag kyl/frys:888226,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYI,Handtag skåp1:Handtag skåp:888229,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYH,Handtag skåp1:Handtag skåp:888230,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYV,Handtag skåp1:Handtag skåp:888232,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYT,Handtag skåp1:Handtag skåp:888234,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYS,Handtag skåp1:Handtag skåp:888235,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYQ,Handtag skåp1:Handtag skåp:888237,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtYP,Handtag skåp1:Handtag skåp:888238,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtjl,Handtag skåp1:Handtag skåp:888408,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtjk,Handtag skåp1:Handtag skåp:888409,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtji,Handtag skåp1:Handtag skåp:888411,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtjh,Handtag skåp1:Handtag skåp:888412,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtey,Handtag skåp1:Handtag skåp:888587,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtex,Handtag skåp1:Handtag skåp:888588,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtev,Handtag skåp1:Handtag skåp:888590,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTteu,Handtag skåp1:Handtag skåp:888591,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTtec,Handtag skåp1:Handtag skåp:888593,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTteb,Handtag skåp1:Handtag skåp:888594,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsKe,Handtag skåp1:Handtag skåp:888863,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsKN,Handtag skåp1:Handtag skåp:888864,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsKL,Handtag skåp1:Handtag skåp:888866,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsKK,Handtag skåp1:Handtag skåp:888867,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsVO,Handtag skåp1:Handtag skåp:889583,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsV7,Handtag skåp1:Handtag skåp:889584,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsV5,Handtag skåp1:Handtag skåp:889586,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsV4,Handtag skåp1:Handtag skåp:889587,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsPI,Handtag skåp1:Handtag skåp:889701,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsPH,Handtag skåp1:Handtag skåp:889702,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsPV,Handtag skåp1:Handtag skåp:889704,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsPU,Handtag skåp1:Handtag skåp:889705,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsPS,Handtag skåp1:Handtag skåp:889707,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+3pFbansyD0KOHFtJHrTsPR,Handtag skåp1:Handtag skåp:889708,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiOe,Handtag skåp1:Handtag skåp:894783,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiPN,Handtag skåp1:Handtag skåp:894784,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiPM,Kök - Kyl frys-en dörr:Frys:894785,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiPL,Handtag kylfrys:Handtag kyl/frys:894786,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiPI,Handtag skåp1:Handtag skåp:894789,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiPH,Handtag skåp1:Handtag skåp:894790,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiPT,Handtag skåp1:Handtag skåp:894794,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiQj,Handtag skåp1:Handtag skåp:894906,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHiQi,Handtag skåp1:Handtag skåp:894907,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHipc,Handtag skåp1:Handtag skåp:896497,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHipb,Handtag skåp1:Handtag skåp:896498,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjHk,Handtag skåp1:Handtag skåp:898425,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjHj,Handtag skåp1:Handtag skåp:898426,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjHh,Handtag skåp1:Handtag skåp:898428,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjHg,Handtag skåp1:Handtag skåp:898429,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjHe,Handtag skåp1:Handtag skåp:898431,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjIN,Handtag skåp1:Handtag skåp:898432,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjir,Handtag skåp1:Handtag skåp:899618,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjiq,Handtag skåp1:Handtag skåp:899619,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjip,Kök - Kyl frys-en dörr:Frys:899620,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjio,Handtag kylfrys:Handtag kyl/frys:899621,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHji$,Handtag skåp1:Handtag skåp:899624,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHji_,Handtag skåp1:Handtag skåp:899625,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjiw,Handtag skåp1:Handtag skåp:899629,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjiu,Handtag skåp1:Handtag skåp:899631,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjid,Handtag skåp1:Handtag skåp:899632,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHje7,Serena bench with three drawers:Serena bench with three drawers:899856,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHje6,"Display-LCD-Panasonic-Standard:47"", 1080p Full HD LCD w/ built-in speaker:899857",IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjnp,Handtag skåp1:Handtag skåp:900452,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHjno,Handtag skåp1:Handtag skåp:900453,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHj$1,Handtag skåp1:Handtag skåp:900822,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qKJYWbnv5I8o6vyLfHj$0,Handtag skåp1:Handtag skåp:900823,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxrr1,Serena bench with three drawers:Serena bench with three drawers:902854,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxrnL,Handtag skåp1:Handtag skåp:903122,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxrnK,Handtag skåp1:Handtag skåp:903123,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxr5u,Handtag skåp1:Handtag skåp:903935,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxr27,Handtag skåp1:Handtag skåp:903936,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxr25,Handtag skåp1:Handtag skåp:903938,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0qdpkovdH5RgxJU7gsxr24,Handtag skåp1:Handtag skåp:903939,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2IzmleSW1Dlx86K0hfkLXi,Handtag skåp1:Handtag skåp:904342,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2IzmleSW1Dlx86K0hfkLXj,Handtag skåp1:Handtag skåp:904343,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2IzmleSW1Dlx86K0hfkLg2,Handtag skåp1:Handtag skåp:904824,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2IzmleSW1Dlx86K0hfkLfJ,Handtag skåp1:Handtag skåp:904873,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2IzmleSW1Dlx86K0hfkLe_,Handtag skåp1:Handtag skåp:904900,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Lp,Kök - Kyl frys-en dörr:Frys:908878,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Lo,Handtag kylfrys:Handtag kyl/frys:908879,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Ll,Handtag skåp1:Handtag skåp:908882,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Lk,Handtag skåp1:Handtag skåp:908883,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Lh,Handtag skåp1:Handtag skåp:908886,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Lb,Handtag skåp1:Handtag skåp:908888,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0La,Handtag skåp1:Handtag skåp:908889,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Lc,Handtag skåp1:Handtag skåp:908891,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0LX,Handtag skåp1:Handtag skåp:908892,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Md,Handtag skåp1:Handtag skåp:908954,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Mc,Handtag skåp1:Handtag skåp:908955,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Na,Handtag skåp1:Handtag skåp:909017,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0Nd,Handtag skåp1:Handtag skåp:909018,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0NW,Handtag skåp1:Handtag skåp:909021,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0NZ,Handtag skåp1:Handtag skåp:909022,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0NT,Handtag skåp1:Handtag skåp:909024,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt0NS,Handtag skåp1:Handtag skåp:909025,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3am,Handtag skåp1:Handtag skåp:909837,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3Z5,Kök - Kyl frys-en dörr:Frys:910328,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3Z4,Handtag kylfrys:Handtag kyl/frys:910329,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3rz,Handtag skåp1:Handtag skåp:910912,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3ry,Handtag skåp1:Handtag skåp:910913,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3Fi,Handtag skåp1:Handtag skåp:911569,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3FL,Handtag skåp1:Handtag skåp:911592,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt38_,Handtag skåp1:Handtag skåp:911619,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt393,Handtag skåp1:Handtag skåp:911742,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt392,Handtag skåp1:Handtag skåp:911743,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3AF,Kök - Kyl frys-en dörr:Frys:911794,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3AE,Handtag kylfrys:Handtag kyl/frys:911795,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3Ty,Kök - Kyl frys-en dörr:Frys:912449,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3T$,Handtag kylfrys:Handtag kyl/frys:912450,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3Ub,Handtag skåp1:Handtag skåp:912536,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0fjrUmmzDB4fngo1stt3Ua,Handtag skåp1:Handtag skåp:912537,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2X_OhCV2r4iwXNvH5Dk$Fj,Handtag skåp1:Handtag skåp:919956,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2X_OhCV2r4iwXNvH5Dk$Fi,Handtag skåp1:Handtag skåp:919957,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+0Um_J2ClP45uPRcRbJqe3T,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:957782,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqeCt,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958140,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqeAt,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958268,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqeBQ,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958289,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqeBj,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958310,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqeBm,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958331,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqe8R,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958352,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqe8k,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958373,IfcFurnishingElement,0.7812,"ML [lightgbm] conf=0.78; signals: geom_max=5.5, geom_mid=2.7, geom_vol=4.9",ml
+0Um_J2ClP45uPRcRbJqe8n,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958394,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhsP,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958482,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhsw,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958513,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhsv,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958514,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhsm,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958523,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhst,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958524,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtE,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958533,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtD,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958534,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtO,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958547,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtV,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958548,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtg,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958561,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtf,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958562,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhta,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958575,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhtx,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958576,IfcFurnishingElement,0.7983,"ML [lightgbm] conf=0.80; signals: geom_max=3.8, geom_mid=2.2, geom_vol=2.8",ml
+0Um_J2ClP45uPRcRbJqhts,Electrical_Solar-Panels_Soprema_Soprasolar_Fix-Evo-Tilt_EN:REC PE 260 HD:958589,IfcFurnishingElement,0.7988,"ML [lightgbm] conf=0.80; signals: geom_max=7.1, geom_mid=3.2, geom_vol=7.6",ml
+2I1hX40SDEbAFJeZO_2_Bt,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963647,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_A2,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963658,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_AT,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963669,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_AY,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963690,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_99,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963713,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_9Q,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963730,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_9L,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963741,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_9W,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963752,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_9r,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963773,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_80,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963784,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_8R,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963795,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_8M,M_RPC Tree - Deciduous:Fraxinus - 5.6 Meters:963806,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_F8,M_RPC Tree - Deciduous:Kousa Dogwood - 3.0 Meters:963840,IfcRailing,0.9407,"ML [lightgbm] conf=0.94; signals: geom_vol=86, geom_mid=5.2, geom_max=5.4",ml
+2I1hX40SDEbAFJeZO_2_F7,M_RPC Tree - Deciduous:Kousa Dogwood - 3.0 Meters:963855,IfcRailing,0.9407,"ML [lightgbm] conf=0.94; signals: geom_vol=86, geom_mid=5.2, geom_max=5.4",ml
+2I1hX40SDEbAFJeZO_2_Fu,M_RPC Tree - Deciduous:Kousa Dogwood - 3.0 Meters:963888,IfcRailing,0.9407,"ML [lightgbm] conf=0.94; signals: geom_vol=86, geom_mid=5.2, geom_max=5.4",ml
+2I1hX40SDEbAFJeZO_2_EE,M_RPC Tree - Deciduous:Lombardy Poplar - 12.2 Meters:963910,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_EP,M_RPC Tree - Deciduous:Lombardy Poplar - 12.2 Meters:963921,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_Ev,M_RPC Tree - Deciduous:Siberian Crab Apple - 6.1 Meters:963953,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_DX,M_RPC Tree - Deciduous:Largetooth Aspen - 7.6 Meters:964009,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_Dy,M_RPC Tree - Deciduous:Largetooth Aspen - 7.6 Meters:964020,IfcBuildingElementProxy,0.35,LLM error: 'GROQ_API_KEY',llm
+2I1hX40SDEbAFJeZO_2_Dt,M_RPC Tree - Deciduous:Largetooth Aspen - 7.6 Meters:964031,IfcBuildingElementProxy,0.25,No signal sufficient for classification,fallback
+2I1hX40SDEbAFJeZO_2_C2,M_RPC Tree - Deciduous:Largetooth Aspen - 7.6 Meters:964042,IfcBuildingElementProxy,0.25,No signal sufficient for classification,fallback
+2I1hX40SDEbAFJeZO_2_CV,M_RPC Tree - Deciduous:Largetooth Aspen - 7.6 Meters:964055,IfcBuildingElementProxy,0.25,No signal sufficient for classification,fallback
+2fypDDb212M80XzLYYLej3,kappa_cycle_shelter_5_5m:Default:968306,IfcRailing,0.7624,"ML [lightgbm] conf=0.76; signals: geom_vol=50, geom_max=5.9, geom_min=2.4",ml
+2SEl4sI2X1JhqYqQydYucp,M_RPC Female:Tina:969384,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.59, geom_mid=0.59",ml
+2SEl4sI2X1JhqYqQydYudQ,M_RPC Female:YinYin:969409,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.68, geom_mid=0.68",ml
+2SEl4sI2X1JhqYqQydYu$M,M_RPC Male:Dwayne:969933,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.61, geom_mid=0.61",ml
+2SEl4sI2X1JhqYqQydYu$f,M_RPC Male:LaRon:969970,IfcFurnishingElement,0.995,"ML [lightgbm] conf=1.00; signals: geom_max=1.9, geom_min=0.65, geom_mid=0.66",ml
+2SEl4sI2X1JhqYqQydYuun,M_RPC Male:Jay:970026,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.65, geom_mid=0.65",ml
+2SEl4sI2X1JhqYqQydYuuW,M_RPC Male:Dwayne:970043,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.61, geom_mid=0.61",ml
+2SEl4sI2X1JhqYqQydYuv1,M_RPC Female:Lisa:970074,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.63, geom_mid=0.63",ml
+2SEl4sI2X1JhqYqQydYuvW,M_RPC Female:Cynthia:970107,IfcFurnishingElement,0.9877,"ML [lightgbm] conf=0.99; signals: geom_max=1.5, geom_min=0.81, geom_mid=0.86",ml
+2SEl4sI2X1JhqYqQydYuw7,M_RPC Male:Dwayne:970140,IfcFurnishingElement,0.9943,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.57, geom_mid=0.57",ml
+2SEl4sI2X1JhqYqQydYuwW,M_RPC Male:Jay:970171,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.6, geom_mid=0.6",ml
+2SEl4sI2X1JhqYqQydYux7,M_RPC Male:Alex:970204,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.72, geom_mid=0.72",ml
+2SEl4sI2X1JhqYqQydYuxc,M_RPC Male:Jay:970237,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.6, geom_mid=0.6",ml
+2SEl4sI2X1JhqYqQydYuq4,M_RPC Female:Florence:970271,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.58, geom_mid=0.58",ml
+2SEl4sI2X1JhqYqQydYurV,M_RPC Beetle:M_RPC Beetle:970308,IfcRailing,0.6922,"ML [lightgbm] conf=0.69; signals: geom_max=3.9, geom_vol=14, geom_mid=2.3",ml
+2SEl4sI2X1JhqYqQydYv4D,M_Hood-Island:1100mm:971286,IfcBuildingElementProxy,0.25,No signal sufficient for classification,fallback
+2SEl4sI2X1JhqYqQydYviQ,Handtag skåp1:Handtag skåp:972801,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2SEl4sI2X1JhqYqQydYviP,Handtag skåp1:Handtag skåp:972802,IfcFurnishingElement,0.85,Furniture/furnishing keyword,rule
+2SEl4sI2X1JhqYqQydYvhp,M_RPC Female:Florence:973288,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.65, geom_mid=0.65",ml
+2SEl4sI2X1JhqYqQydYva7,M_RPC Female:Cynthia:973340,IfcFurnishingElement,0.9889,"ML [lightgbm] conf=0.99; signals: geom_max=1.5, geom_min=0.86, geom_mid=0.98",ml
+2SEl4sI2X1JhqYqQydYv$Y,M_RPC Male:Dwayne:974073,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.61, geom_mid=0.61",ml
+0ifV7awIzBlRVUTYG1zpXQ,M_RPC Tree - Deciduous:Kousa Dogwood - 3.0 Meters:975079,IfcRailing,0.9407,"ML [lightgbm] conf=0.94; signals: geom_vol=86, geom_mid=5.2, geom_max=5.4",ml
+0ifV7awIzBlRVUTYG1zpcr,M_RPC Tree - Deciduous:Kousa Dogwood - 3.0 Meters:975112,IfcRailing,0.9407,"ML [lightgbm] conf=0.94; signals: geom_vol=86, geom_mid=5.2, geom_max=5.4",ml
+0ifV7awIzBlRVUTYG1zpc8,M_RPC Male:Alex:975157,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.66, geom_mid=0.66",ml
+0ifV7awIzBlRVUTYG1zpd3,M_RPC Female:YinYin:975230,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.65, geom_mid=0.65",ml
+0ifV7awIzBlRVUTYG1zpa9,M_RPC Male:Dwayne:975284,IfcFurnishingElement,0.9947,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.65, geom_mid=0.65",ml
+0ifV7awIzBlRVUTYG1zpbQ,M_RPC Female:Cathy:975335,IfcFurnishingElement,0.9875,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.73, geom_mid=0.77",ml
+0ifV7awIzBlRVUTYG1zpbL,M_RPC Male:Alex:975336,IfcFurnishingElement,0.9951,"ML [lightgbm] conf=1.00; signals: geom_max=1.8, geom_min=0.69, geom_mid=0.69",ml
+0ifV7awIzBlRVUTYG1zpg5,M_RPC Male:Alex:975416,IfcFurnishingElement,0.9951,"ML [lightgbm] conf=1.00; signals: geom_max=1.8, geom_min=0.69, geom_mid=0.69",ml
+0ifV7awIzBlRVUTYG1zpg4,M_RPC Female:Florence:975417,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.7, geom_min=0.63, geom_mid=0.63",ml
+0ifV7awIzBlRVUTYG1zpuT,M_RPC Female:Cynthia:976544,IfcFurnishingElement,0.9889,"ML [lightgbm] conf=0.99; signals: geom_max=1.5, geom_min=0.87, geom_mid=1",ml
+0ifV7awIzBlRVUTYG1zpvk,M_RPC Male:Alex:976595,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.68, geom_mid=0.68",ml
+0ifV7awIzBlRVUTYG1zp2K,M_RPC Tree - Deciduous:Gray Birch - 3.1 Meters:976937,IfcFurnishingElement,0.9026,"ML [lightgbm] conf=0.90; signals: geom_max=3.1, geom_vol=11, geom_min=1.8",ml
+0ifV7awIzBlRVUTYG1zp29,M_RPC Tree - Deciduous:Gray Birch - 3.1 Meters:976948,IfcFurnishingElement,0.9026,"ML [lightgbm] conf=0.90; signals: geom_max=3.1, geom_vol=11, geom_min=1.8",ml
+0ifV7awIzBlRVUTYG1zp3v,M_RPC Female:Cathy:976964,IfcFurnishingElement,0.9875,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.72, geom_mid=0.77",ml
+0ifV7awIzBlRVUTYG1zp3s,M_RPC Female:Cynthia:976971,IfcFurnishingElement,0.9889,"ML [lightgbm] conf=0.99; signals: geom_max=1.5, geom_min=0.86, geom_mid=0.97",ml
+0ifV7awIzBlRVUTYG1zp3l,M_RPC Male:LaRon:976978,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.9, geom_min=0.61, geom_mid=0.63",ml
+0ifV7awIzBlRVUTYG1zp3a,M_RPC Male:Dwayne:976985,IfcFurnishingElement,0.9949,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.67, geom_mid=0.67",ml
+0ifV7awIzBlRVUTYG1zp0F,M_RPC Male:LaRon:977074,IfcFurnishingElement,0.9957,"ML [lightgbm] conf=1.00; signals: geom_max=1.9, geom_min=0.7, geom_mid=0.7",ml
+0ifV7awIzBlRVUTYG1zp7Z,M_RPC Female:YinYin:977246,IfcFurnishingElement,0.9944,"ML [lightgbm] conf=0.99; signals: geom_max=1.8, geom_min=0.6, geom_mid=0.6",ml
